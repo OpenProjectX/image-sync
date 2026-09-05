@@ -51,3 +51,4 @@ images:
   - source: haproxy:3.0-alpine
   - source: trinodb/trino:483
   - source: apache/polaris:1.7.0
+  - source: eclipse-temurin:17-jdk
