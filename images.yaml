@@ -53,3 +53,4 @@ images:
   - source: apache/polaris:1.7.0
   - source: eclipse-temurin:17-jdk
   - source: cloakhq/cloakbrowser:0.5.10
+  - source: weidongshen/abap-cloud-developer-trial:2025
