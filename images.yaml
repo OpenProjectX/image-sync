@@ -62,3 +62,7 @@ images:
   - source: haproxy:3.2-alpine
   - source: testcontainers/ryuk:0.14.0
   - source: alpine:3.17
+  # ldap-rs enterprise client integration tests
+  - source: quay.io/keycloak/keycloak:26.4.7
+  - source: grafana/grafana:12.3.2
+  - source: jenkins/jenkins:2.555.3-jdk21
