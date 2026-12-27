@@ -54,3 +54,11 @@ images:
   - source: eclipse-temurin:17-jdk
   - source: cloakhq/cloakbrowser:0.5.10
   - source: weidongshen/abap-cloud-developer-trial:2025
+  # ldap-rs CI and Testcontainers 2.0.4
+  - source: rust:1.97.0-alpine
+  - source: pingcap/pd:v8.5.2
+  - source: pingcap/tikv:v8.5.2
+  - source: yugabytedb/yugabyte:2025.2.2.2-b11
+  - source: haproxy:3.2-alpine
+  - source: testcontainers/ryuk:0.14.0
+  - source: alpine:3.17
