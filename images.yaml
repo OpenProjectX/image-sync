@@ -66,3 +66,5 @@ images:
   - source: quay.io/keycloak/keycloak:26.4.7
   - source: grafana/grafana:12.3.2
   - source: jenkins/jenkins:2.555.3-jdk21
+  # ldap-rs observability integration tests
+  - source: otel/opentelemetry-collector-contrib:0.147.0
